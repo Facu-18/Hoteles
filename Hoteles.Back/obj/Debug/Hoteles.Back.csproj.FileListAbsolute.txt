@@ -1,0 +1,6 @@
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Back\bin\Debug\Hoteles.Back.dll
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Back\bin\Debug\Hoteles.Back.pdb
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Back\obj\Debug\Hoteles.Back.csproj.AssemblyReference.cache
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Back\obj\Debug\Hoteles.Back.csproj.CoreCompileInputs.cache
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Back\obj\Debug\Hoteles.Back.dll
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Back\obj\Debug\Hoteles.Back.pdb

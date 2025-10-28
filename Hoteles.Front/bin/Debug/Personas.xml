@@ -1,0 +1,9 @@
+<?xml version="1.0" standalone="yes"?>
+<DocumentElement>
+  <Reservas>
+    <Id>7</Id>
+    <NombrePersona>facu</NombrePersona>
+    <Dni>46707509</Dni>
+    <IdHotel>4</IdHotel>
+  </Reservas>
+</DocumentElement>

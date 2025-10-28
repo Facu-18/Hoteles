@@ -1,0 +1,33 @@
+<?xml version="1.0" standalone="yes"?>
+<DocumentElement>
+  <Hoteles>
+    <Id>1</Id>
+    <Nombre>Hotel Central</Nombre>
+    <Direccion>Av. Siempre Viva 742</Direccion>
+    <Estrellas>3</Estrellas>
+  </Hoteles>
+  <Hoteles>
+    <Id>2</Id>
+    <Nombre>Gran Palace</Nombre>
+    <Direccion>Calle Corrientes 1200</Direccion>
+    <Estrellas>5</Estrellas>
+  </Hoteles>
+  <Hoteles>
+    <Id>3</Id>
+    <Nombre>Costa Azul</Nombre>
+    <Direccion>Boulevard del Mar 101</Direccion>
+    <Estrellas>4</Estrellas>
+  </Hoteles>
+  <Hoteles>
+    <Id>5</Id>
+    <Nombre>Norte Business</Nombre>
+    <Direccion>Mitre 555</Direccion>
+    <Estrellas>3</Estrellas>
+  </Hoteles>
+  <Hoteles>
+    <Id>55</Id>
+    <Nombre>Hotel Facu</Nombre>
+    <Direccion>Av. Alfonso</Direccion>
+    <Estrellas>5</Estrellas>
+  </Hoteles>
+</DocumentElement>

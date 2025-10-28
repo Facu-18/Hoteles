@@ -1,0 +1,16 @@
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Front\bin\Debug\Hoteles.Front.exe.config
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Front\bin\Debug\Hoteles.Front.exe
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Front\bin\Debug\Hoteles.Front.pdb
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Front\bin\Debug\Hoteles.Back.dll
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Front\bin\Debug\Hoteles.Back.pdb
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Front\obj\Debug\Hoteles.Front.csproj.AssemblyReference.cache
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Front\obj\Debug\Hoteles.Front.Form1.resources
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Front\obj\Debug\Hoteles.Front.Properties.Resources.resources
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Front\obj\Debug\Hoteles.Front.csproj.GenerateResource.cache
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Front\obj\Debug\Hoteles.Front.csproj.CoreCompileInputs.cache
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Front\obj\Debug\Hoteles..BD970681.Up2Date
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Front\obj\Debug\Hoteles.Front.exe
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Front\obj\Debug\Hoteles.Front.pdb
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Front\obj\Debug\Hoteles.Front.exe.config
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Front\obj\Debug\Hoteles.Front.Form2.resources
+C:\Users\Tonchi\source\repos\Hoteles\Hoteles.Front\obj\Debug\Hoteles.Front.Form3.resources

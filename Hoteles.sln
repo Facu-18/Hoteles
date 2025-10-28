@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hoteles.Front", "Hoteles.Front\Hoteles.Front.csproj", "{8215EDEE-685B-4837-9570-1CBDFDD4AA78}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hoteles.Back", "Hoteles.Back\Hoteles.Back.csproj", "{82CB9DEE-8484-469E-8504-1C6E4D804DCA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8215EDEE-685B-4837-9570-1CBDFDD4AA78}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8215EDEE-685B-4837-9570-1CBDFDD4AA78}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8215EDEE-685B-4837-9570-1CBDFDD4AA78}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8215EDEE-685B-4837-9570-1CBDFDD4AA78}.Release|Any CPU.Build.0 = Release|Any CPU
+		{82CB9DEE-8484-469E-8504-1C6E4D804DCA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82CB9DEE-8484-469E-8504-1C6E4D804DCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{82CB9DEE-8484-469E-8504-1C6E4D804DCA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{82CB9DEE-8484-469E-8504-1C6E4D804DCA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A0FB2269-3004-4148-802F-AE0B04B8FF10}
+	EndGlobalSection
+EndGlobal
